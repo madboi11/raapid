@@ -1,0 +1,40 @@
+# Environment — never commit secrets
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Sentence-transformers model cache (large binary)
+.cache/
+models/
+
+# xhtml2pdf / codehilite cache
+*.css.cache
+
+# Source markdown and PDF conversion script (PDFs included, not source)
+ARCHITECTURE.md
+TASK2_ANSWERS.md
+convert_to_pdf.py
+WALKTHROUGH_SCRIPT.md
